@@ -118,9 +118,9 @@ pip install -r simulation\requirements.txt
 python simulation\mock_modbus_server.py --host 127.0.0.1 --port 1502
 ~~~
 
-## GitHub preparation
+## Repository
 
-Repository name requested: automated-car-wash-plc. Visibility requested: **public**. No valid remote URL was supplied; YOUR-USERNAME in the prompt is a placeholder. The local preparation will stop after staging so you can review the full status and staged file list. No commit, repository creation, or push is performed until you confirm.
+This project is published publicly at [mutahir-hussaiin/automated-car-wash-plc](https://github.com/mutahir-hussaiin/automated-car-wash-plc). The `main` branch contains the engineering documentation, control reference, and mock simulation files listed above.
 
 ## License
 

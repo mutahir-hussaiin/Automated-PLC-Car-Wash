@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "server": {"host": "127.0.0.1", "port": 1502, "unit_id": 1},
+  "coils_twin_to_test_inputs": {
+    "StartPB": 0, "StopPB": 1, "EntrySensor": 2,
+    "ZonePrewash": 3, "ZoneSoap": 4, "ZoneBrush": 5,
+    "ZoneRinse": 6, "ZoneDry": 7, "ExitSensor": 8,
+    "SumpLow": 9, "SumpHigh": 10, "ConveyorOL": 11,
+    "BrushOL": 12, "PumpOL": 13, "SafetyChainHealthy": 14
+  },
+  "discrete_inputs_status": {
+    "Conveyor": 0, "PrewashPump": 1, "SoapValve": 2,
+    "BrushMotor": 3, "RinsePump": 4, "Dryer": 5,
+    "ReclaimTransfer": 6, "FreshTopupValve": 7, "FaultActive": 8
+  },
+  "holding_registers": {
+    "Mode": 0, "StepCode": 1, "FaultCode": 2,
+    "Heartbeat": 3, "WashCountLowWord": 4
+  },
+  "step_codes": {"IDLE": 0, "PREWASH": 1, "SOAP": 2, "BRUSH": 3, "RINSE": 4, "DRY": 5, "EXITING": 6, "FAULT": 7},
+  "mode_codes": {"OFFLINE_SIM": 0, "HIL_TEST": 1, "PHYSICAL_READ_ONLY": 2}
+}

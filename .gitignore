@@ -1,0 +1,49 @@
+# Editor and temporary files
+*.tmp
+*.temp
+*.bak
+*.lock
+~$*
+*~
+*.swp
+*.swo
+*.orig
+
+# CODESYS generated compile/runtime information
+*.compileinfo
+*.bootinfo
+*.bootinfo_guids
+*.app
+*.crc
+*.runtime
+
+# CODESYS and common build/cache directories
+_Boot/
+**/_Boot/
+bin/
+**/bin/
+obj/
+**/obj/
+.cache/
+**/.cache/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.venv/
+
+# IDE/user-local state and logs
+*.project.user
+*.log
+*.trace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unnecessary downloaded/export bundles. CODESYS .project and
+# .projectarchive files remain trackable; so do ST/XML/PDF exports.
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
